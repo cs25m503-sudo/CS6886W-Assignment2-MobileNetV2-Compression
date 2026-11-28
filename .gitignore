@@ -1,0 +1,6 @@
+.venv/
+data/
+wandb/
+__pycache__/
+*.pyc
+*.pdf
