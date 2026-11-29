@@ -1,0 +1,55 @@
+{
+  "fp32_acc": 95.48,
+  "fp32_model_mb": 8.6627883911,
+  "best_model_compression": {
+    "run_name": "W2A8_fl8_dw2_qat10",
+    "compression_ratio": 13.0177145748,
+    "model_size_mb": 0.6654615402,
+    "quantized_acc": 92.91,
+    "weight_compression_ratio": 14.0033568994,
+    "activation_compression_ratio": 3.99934732,
+    "overhead_kb": 133.6904296875,
+    "packed_vram_mb": 0.7475585938,
+    "vram_compression_ratio": 11.6917047681
+  },
+  "best_weight_compression": {
+    "run_name": "W2A8_fl8_dw2_qat10",
+    "weight_compression_ratio": 14.0033568994,
+    "weight_payload_mb": 0.53490448,
+    "weight_scales_kb": 66.6640625,
+    "quantized_acc": 92.91
+  },
+  "best_activation_compression": {
+    "run_name": "W4A4_fl8_dw4_qat10",
+    "activation_compression_ratio": 7.9760199915,
+    "activation_fp32_kb": 6343.0,
+    "activation_quant_kb": 795.2587890625,
+    "quantized_acc": 94.78
+  },
+  "max_compression_all": {
+    "run_name": "W2A4_fl8_dw2_qat10",
+    "compression_ratio": 13.0177145748,
+    "weight_compression_ratio": 14.0033568994,
+    "activation_compression_ratio": 7.9760199915,
+    "model_size_mb": 0.6654615402,
+    "quantized_acc": 91.65
+  },
+  "best_cr_within_0.5pct_drop": {
+    "run": "W3A8_fl8_dw3_qat10",
+    "compression_ratio": 9.3510411273,
+    "quantized_acc": 95.02,
+    "model_size_mb": 0.9263982773
+  },
+  "best_cr_within_1.0pct_drop": {
+    "run": "W3A8_fl8_dw3_qat10",
+    "compression_ratio": 9.3510411273,
+    "quantized_acc": 95.02,
+    "model_size_mb": 0.9263982773
+  },
+  "best_cr_within_2.0pct_drop": {
+    "run": "W2A8_fl8_dw8_qat10",
+    "compression_ratio": 12.1771313283,
+    "quantized_acc": 94.02,
+    "model_size_mb": 0.7113981247
+  }
+}
