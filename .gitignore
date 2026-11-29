@@ -4,3 +4,4 @@ wandb/
 __pycache__/
 *.pyc
 *.pdf
+checkpoints/*_last.pth
