@@ -1,0 +1,1572 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run tr7w51w2
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101508-tr7w51w2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W8A8_fl8_dw8_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tr7w51w2
+[W8A8_fl8_dw8_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.48%
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading wandb-summary.json
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 3.88277
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W8A8_fl8_dw8_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tr7w51w2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101508-tr7w51w2/logs
+
+===== W8A8_fl8_dw8_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.48% (PTQ 95.48%)
+model     : 8.663 MB -> 2.231 MB | compression ratio 3.88x
+weights   : 8.402 MB -> payload 2.101 MB + scales 66.7 KB | ratio 3.88x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (5.9% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 2.312 MB | ratio 3.78x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run eq02281u
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101525-eq02281u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W8A6_fl8_dw8_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/eq02281u
+[W8A6_fl8_dw8_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.43%
+wandb: updating run metadata
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.04
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 3.88277
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W8A6_fl8_dw8_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/eq02281u
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101525-eq02281u/logs
+
+===== W8A6_fl8_dw8_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.44% (PTQ 95.43%)
+model     : 8.663 MB -> 2.231 MB | compression ratio 3.88x
+weights   : 8.402 MB -> payload 2.101 MB + scales 66.7 KB | ratio 3.88x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (5.9% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 2.312 MB | ratio 3.78x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run ioa02uee
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101542-ioa02uee
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W8A4_fl8_dw8_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ioa02uee
+[W8A4_fl8_dw8_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 94.29%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.2
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 3.88277
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W8A4_fl8_dw8_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ioa02uee
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101542-ioa02uee/logs
+
+===== W8A4_fl8_dw8_qat0 =====
+accuracy  : FP32 95.48% -> packed 94.28% (PTQ 94.29%)
+model     : 8.663 MB -> 2.231 MB | compression ratio 3.88x
+weights   : 8.402 MB -> payload 2.101 MB + scales 66.7 KB | ratio 3.88x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (5.9% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 2.312 MB | ratio 3.78x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 3rj81i23
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101558-3rj81i23
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W6A8_fl8_dw6_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/3rj81i23
+[W6A8_fl8_dw6_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.50%
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading wandb-summary.json; uploading output.log
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop -0.03
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.0683
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W6A8_fl8_dw6_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/3rj81i23
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101558-3rj81i23/logs
+
+===== W6A8_fl8_dw6_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.51% (PTQ 95.50%)
+model     : 8.663 MB -> 1.709 MB | compression ratio 5.07x
+weights   : 8.402 MB -> payload 1.579 MB + scales 66.7 KB | ratio 5.11x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (7.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.792 MB | ratio 4.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run frb41x83
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101616-frb41x83
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W6A6_fl8_dw6_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/frb41x83
+[W6A6_fl8_dw6_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.44%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.04
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.0683
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W6A6_fl8_dw6_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/frb41x83
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101616-frb41x83/logs
+
+===== W6A6_fl8_dw6_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.44% (PTQ 95.44%)
+model     : 8.663 MB -> 1.709 MB | compression ratio 5.07x
+weights   : 8.402 MB -> payload 1.579 MB + scales 66.7 KB | ratio 5.11x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (7.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 1.792 MB | ratio 4.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run u9zrw96a
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101633-u9zrw96a
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W6A4_fl8_dw6_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u9zrw96a
+[W6A4_fl8_dw6_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 94.27%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.22
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.0683
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W6A4_fl8_dw6_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u9zrw96a
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101633-u9zrw96a/logs
+
+===== W6A4_fl8_dw6_qat0 =====
+accuracy  : FP32 95.48% -> packed 94.26% (PTQ 94.27%)
+model     : 8.663 MB -> 1.709 MB | compression ratio 5.07x
+weights   : 8.402 MB -> payload 1.579 MB + scales 66.7 KB | ratio 5.11x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (7.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.792 MB | ratio 4.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run pxq1u3es
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101651-pxq1u3es
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W5A8_fl8_dw5_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/pxq1u3es
+[W5A8_fl8_dw5_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.33%
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.14
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.98147
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W5A8_fl8_dw5_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/pxq1u3es
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101651-pxq1u3es/logs
+
+===== W5A8_fl8_dw5_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.34% (PTQ 95.33%)
+model     : 8.663 MB -> 1.448 MB | compression ratio 5.98x
+weights   : 8.402 MB -> payload 1.318 MB + scales 66.7 KB | ratio 6.08x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (9.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.536 MB | ratio 5.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run zmp8sa5i
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101708-zmp8sa5i
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W5A6_fl8_dw5_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zmp8sa5i
+[W5A6_fl8_dw5_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 95.25%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.22
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.98147
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W5A6_fl8_dw5_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zmp8sa5i
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101708-zmp8sa5i/logs
+
+===== W5A6_fl8_dw5_qat0 =====
+accuracy  : FP32 95.48% -> packed 95.26% (PTQ 95.25%)
+model     : 8.663 MB -> 1.448 MB | compression ratio 5.98x
+weights   : 8.402 MB -> payload 1.318 MB + scales 66.7 KB | ratio 6.08x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (9.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 1.536 MB | ratio 5.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run qe7n4ltx
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101725-qe7n4ltx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W5A4_fl8_dw5_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/qe7n4ltx
+[W5A4_fl8_dw5_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 94.01%
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading config.yaml; uploading output.log
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.47
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 5.98147
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W5A4_fl8_dw5_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/qe7n4ltx
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101725-qe7n4ltx/logs
+
+===== W5A4_fl8_dw5_qat0 =====
+accuracy  : FP32 95.48% -> packed 94.01% (PTQ 94.01%)
+model     : 8.663 MB -> 1.448 MB | compression ratio 5.98x
+weights   : 8.402 MB -> payload 1.318 MB + scales 66.7 KB | ratio 6.08x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (9.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.536 MB | ratio 5.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 5hn6g2is
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101743-5hn6g2is
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W4A8_fl8_dw4_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/5hn6g2is
+[W4A8_fl8_dw4_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 94.14%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.31
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 7.29599
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W4A8_fl8_dw4_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/5hn6g2is
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101743-5hn6g2is/logs
+
+===== W4A8_fl8_dw4_qat0 =====
+accuracy  : FP32 95.48% -> packed 94.17% (PTQ 94.14%)
+model     : 8.663 MB -> 1.187 MB | compression ratio 7.30x
+weights   : 8.402 MB -> payload 1.057 MB + scales 66.7 KB | ratio 7.49x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (11.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.271 MB | ratio 6.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run zrnhq1qm
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101801-zrnhq1qm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W4A6_fl8_dw4_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zrnhq1qm
+[W4A6_fl8_dw4_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 94.06%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.42
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 7.29599
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W4A6_fl8_dw4_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zrnhq1qm
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101801-zrnhq1qm/logs
+
+===== W4A6_fl8_dw4_qat0 =====
+accuracy  : FP32 95.48% -> packed 94.06% (PTQ 94.06%)
+model     : 8.663 MB -> 1.187 MB | compression ratio 7.30x
+weights   : 8.402 MB -> payload 1.057 MB + scales 66.7 KB | ratio 7.49x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (11.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 1.271 MB | ratio 6.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run h7hthz1f
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101818-h7hthz1f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W4A4_fl8_dw4_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/h7hthz1f
+[W4A4_fl8_dw4_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 92.86%
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 2.62
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 7.29599
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W4A4_fl8_dw4_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/h7hthz1f
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101818-h7hthz1f/logs
+
+===== W4A4_fl8_dw4_qat0 =====
+accuracy  : FP32 95.48% -> packed 92.86% (PTQ 92.86%)
+model     : 8.663 MB -> 1.187 MB | compression ratio 7.30x
+weights   : 8.402 MB -> payload 1.057 MB + scales 66.7 KB | ratio 7.49x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (11.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.271 MB | ratio 6.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run kfv3km3k
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101836-kfv3km3k
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A8_fl8_dw3_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/kfv3km3k
+[W3A8_fl8_dw3_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 81.58%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 13.92
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 9.35104
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W3A8_fl8_dw3_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/kfv3km3k
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101836-kfv3km3k/logs
+
+===== W3A8_fl8_dw3_qat0 =====
+accuracy  : FP32 95.48% -> packed 81.56% (PTQ 81.58%)
+model     : 8.663 MB -> 0.926 MB | compression ratio 9.35x
+weights   : 8.402 MB -> payload 0.796 MB + scales 66.7 KB | ratio 9.76x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (14.1% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.013 MB | ratio 8.63x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run xegk8wpi
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101852-xegk8wpi
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A6_fl8_dw3_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/xegk8wpi
+[W3A6_fl8_dw3_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 81.57%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 13.9
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 9.35104
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W3A6_fl8_dw3_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/xegk8wpi
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101852-xegk8wpi/logs
+
+===== W3A6_fl8_dw3_qat0 =====
+accuracy  : FP32 95.48% -> packed 81.58% (PTQ 81.57%)
+model     : 8.663 MB -> 0.926 MB | compression ratio 9.35x
+weights   : 8.402 MB -> payload 0.796 MB + scales 66.7 KB | ratio 9.76x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (14.1% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 1.013 MB | ratio 8.63x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 3g3u6g2w
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101910-3g3u6g2w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A4_fl8_dw3_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/3g3u6g2w
+[W3A4_fl8_dw3_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 79.00%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 16.48
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 9.35104
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W3A4_fl8_dw3_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/3g3u6g2w
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101910-3g3u6g2w/logs
+
+===== W3A4_fl8_dw3_qat0 =====
+accuracy  : FP32 95.48% -> packed 79.00% (PTQ 79.00%)
+model     : 8.663 MB -> 0.926 MB | compression ratio 9.35x
+weights   : 8.402 MB -> payload 0.796 MB + scales 66.7 KB | ratio 9.76x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (14.1% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.013 MB | ratio 8.63x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run kobsikpd
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101928-kobsikpd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A8_fl8_dw2_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/kobsikpd
+[W2A8_fl8_dw2_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 10.00%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 85.48
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 13.01771
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W2A8_fl8_dw2_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/kobsikpd
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101928-kobsikpd/logs
+
+===== W2A8_fl8_dw2_qat0 =====
+accuracy  : FP32 95.48% -> packed 10.00% (PTQ 10.00%)
+model     : 8.663 MB -> 0.665 MB | compression ratio 13.02x
+weights   : 8.402 MB -> payload 0.535 MB + scales 66.7 KB | ratio 14.00x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (19.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 0.748 MB | ratio 11.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 6g4ew80j
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_101946-6g4ew80j
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A6_fl8_dw2_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/6g4ew80j
+[W2A6_fl8_dw2_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 10.00%
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading wandb-summary.json
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 85.48
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 5.32741
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 5.33309
+wandb:        activation_quant_bits 6
+wandb:          activation_quant_kb 1190.63379
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 13.01771
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W2A6_fl8_dw2_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/6g4ew80j
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_101946-6g4ew80j/logs
+
+===== W2A6_fl8_dw2_qat0 =====
+accuracy  : FP32 95.48% -> packed 10.00% (PTQ 10.00%)
+model     : 8.663 MB -> 0.665 MB | compression ratio 13.02x
+weights   : 8.402 MB -> payload 0.535 MB + scales 66.7 KB | ratio 14.00x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (19.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1190.6 KB | ratio 5.33x
+VRAM (measured): 8.740 MB -> 0.748 MB | ratio 11.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run crwbz7qm
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_102004-crwbz7qm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A4_fl8_dw2_qat0
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/crwbz7qm
+[W2A4_fl8_dw2_qat0] FP32 95.48% | BN-folded 95.48% | PTQ 10.00%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 0-0, summary, console lines 0-8
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +21 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 85.48
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 13.01771
+wandb:                          +22 ...
+wandb: 
+wandb: 🚀 View run W2A4_fl8_dw2_qat0 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/crwbz7qm
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_102004-crwbz7qm/logs
+
+===== W2A4_fl8_dw2_qat0 =====
+accuracy  : FP32 95.48% -> packed 10.00% (PTQ 10.00%)
+model     : 8.663 MB -> 0.665 MB | compression ratio 13.02x
+weights   : 8.402 MB -> payload 0.535 MB + scales 66.7 KB | ratio 14.00x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (19.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 0.748 MB | ratio 11.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run ipym0907
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_102022-ipym0907
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W4A8_fl8_dw4_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ipym0907
+[W4A8_fl8_dw4_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 94.14%
+  QAT epoch 1/10 | train loss 0.6362 | fake-quant test acc 94.06%
+  QAT epoch 2/10 | train loss 0.6385 | fake-quant test acc 93.87%
+  QAT epoch 3/10 | train loss 0.6310 | fake-quant test acc 94.57%
+  QAT epoch 4/10 | train loss 0.6279 | fake-quant test acc 94.96%
+  QAT epoch 5/10 | train loss 0.6275 | fake-quant test acc 94.80%
+  QAT epoch 6/10 | train loss 0.6201 | fake-quant test acc 95.05%
+  QAT epoch 7/10 | train loss 0.6134 | fake-quant test acc 95.00%
+  QAT epoch 8/10 | train loss 0.6079 | fake-quant test acc 95.27%
+  QAT epoch 9/10 | train loss 0.6053 | fake-quant test acc 95.20%
+  QAT epoch 10/10 | train loss 0.6024 | fake-quant test acc 95.31%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.17
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 7.29599
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W4A8_fl8_dw4_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ipym0907
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_102022-ipym0907/logs
+
+===== W4A8_fl8_dw4_qat10 =====
+accuracy  : FP32 95.48% -> packed 95.31% (PTQ 94.14%, QAT 95.31%)
+model     : 8.663 MB -> 1.187 MB | compression ratio 7.30x
+weights   : 8.402 MB -> payload 1.057 MB + scales 66.7 KB | ratio 7.49x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (11.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.271 MB | ratio 6.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run tyq71pcf
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_102628-tyq71pcf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W4A4_fl8_dw4_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tyq71pcf
+[W4A4_fl8_dw4_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 92.86%
+  QAT epoch 1/10 | train loss 0.6773 | fake-quant test acc 93.63%
+  QAT epoch 2/10 | train loss 0.6699 | fake-quant test acc 93.76%
+  QAT epoch 3/10 | train loss 0.6636 | fake-quant test acc 94.02%
+  QAT epoch 4/10 | train loss 0.6549 | fake-quant test acc 94.04%
+  QAT epoch 5/10 | train loss 0.6567 | fake-quant test acc 94.04%
+  QAT epoch 6/10 | train loss 0.6451 | fake-quant test acc 94.39%
+  QAT epoch 7/10 | train loss 0.6404 | fake-quant test acc 94.46%
+  QAT epoch 8/10 | train loss 0.6340 | fake-quant test acc 94.49%
+  QAT epoch 9/10 | train loss 0.6321 | fake-quant test acc 94.67%
+  QAT epoch 10/10 | train loss 0.6275 | fake-quant test acc 94.78%
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.7
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 7.29599
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W4A4_fl8_dw4_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tyq71pcf
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_102628-tyq71pcf/logs
+
+===== W4A4_fl8_dw4_qat10 =====
+accuracy  : FP32 95.48% -> packed 94.78% (PTQ 92.86%, QAT 94.78%)
+model     : 8.663 MB -> 1.187 MB | compression ratio 7.30x
+weights   : 8.402 MB -> payload 1.057 MB + scales 66.7 KB | ratio 7.49x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (11.0% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.271 MB | ratio 6.88x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run tv5b65rt
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_103241-tv5b65rt
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A8_fl8_dw3_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tv5b65rt
+[W3A8_fl8_dw3_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 81.58%
+  QAT epoch 1/10 | train loss 0.6828 | fake-quant test acc 93.60%
+  QAT epoch 2/10 | train loss 0.6678 | fake-quant test acc 93.87%
+  QAT epoch 3/10 | train loss 0.6625 | fake-quant test acc 93.89%
+  QAT epoch 4/10 | train loss 0.6526 | fake-quant test acc 93.56%
+  QAT epoch 5/10 | train loss 0.6534 | fake-quant test acc 94.11%
+  QAT epoch 6/10 | train loss 0.6441 | fake-quant test acc 94.28%
+  QAT epoch 7/10 | train loss 0.6371 | fake-quant test acc 94.51%
+  QAT epoch 8/10 | train loss 0.6281 | fake-quant test acc 94.28%
+  QAT epoch 9/10 | train loss 0.6237 | fake-quant test acc 94.57%
+  QAT epoch 10/10 | train loss 0.6213 | fake-quant test acc 95.05%
+wandb: updating run metadata
+wandb: updating run metadata; uploading history steps 9-10, summary, console lines 10-18
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading config.yaml
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.46
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 9.35104
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W3A8_fl8_dw3_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/tv5b65rt
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_103241-tv5b65rt/logs
+
+===== W3A8_fl8_dw3_qat10 =====
+accuracy  : FP32 95.48% -> packed 95.02% (PTQ 81.58%, QAT 95.05%)
+model     : 8.663 MB -> 0.926 MB | compression ratio 9.35x
+weights   : 8.402 MB -> payload 0.796 MB + scales 66.7 KB | ratio 9.76x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (14.1% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.013 MB | ratio 8.63x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 68eyqmok
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_103849-68eyqmok
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A8_fl8_dw8_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/68eyqmok
+[W3A8_fl8_dw8_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 92.15%
+  QAT epoch 1/10 | train loss 0.6595 | fake-quant test acc 94.07%
+  QAT epoch 2/10 | train loss 0.6566 | fake-quant test acc 93.90%
+  QAT epoch 3/10 | train loss 0.6477 | fake-quant test acc 93.78%
+  QAT epoch 4/10 | train loss 0.6416 | fake-quant test acc 94.05%
+  QAT epoch 5/10 | train loss 0.6400 | fake-quant test acc 93.92%
+  QAT epoch 6/10 | train loss 0.6298 | fake-quant test acc 94.93%
+  QAT epoch 7/10 | train loss 0.6261 | fake-quant test acc 94.83%
+  QAT epoch 8/10 | train loss 0.6183 | fake-quant test acc 94.86%
+  QAT epoch 9/10 | train loss 0.6141 | fake-quant test acc 95.15%
+  QAT epoch 10/10 | train loss 0.6108 | fake-quant test acc 95.12%
+wandb: updating run metadata
+wandb: updating run metadata; uploading history steps 9-10, summary, console lines 10-18
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.34
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 8.97997
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W3A8_fl8_dw8_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/68eyqmok
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_103849-68eyqmok/logs
+
+===== W3A8_fl8_dw8_qat10 =====
+accuracy  : FP32 95.48% -> packed 95.14% (PTQ 92.15%, QAT 95.12%)
+model     : 8.663 MB -> 0.965 MB | compression ratio 8.98x
+weights   : 8.402 MB -> payload 0.834 MB + scales 66.7 KB | ratio 9.34x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (13.5% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 1.051 MB | ratio 8.32x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run oaotnnh8
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_104457-oaotnnh8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A4_fl8_dw3_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/oaotnnh8
+[W3A4_fl8_dw3_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 79.00%
+  QAT epoch 1/10 | train loss 0.7305 | fake-quant test acc 92.53%
+  QAT epoch 2/10 | train loss 0.7070 | fake-quant test acc 93.00%
+  QAT epoch 3/10 | train loss 0.6922 | fake-quant test acc 93.47%
+  QAT epoch 4/10 | train loss 0.6855 | fake-quant test acc 92.84%
+  QAT epoch 5/10 | train loss 0.6831 | fake-quant test acc 93.76%
+  QAT epoch 6/10 | train loss 0.6699 | fake-quant test acc 93.79%
+  QAT epoch 7/10 | train loss 0.6620 | fake-quant test acc 93.90%
+  QAT epoch 8/10 | train loss 0.6539 | fake-quant test acc 94.11%
+  QAT epoch 9/10 | train loss 0.6481 | fake-quant test acc 94.07%
+  QAT epoch 10/10 | train loss 0.6438 | fake-quant test acc 94.24%
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.27
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 9.35104
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W3A4_fl8_dw3_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/oaotnnh8
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_104457-oaotnnh8/logs
+
+===== W3A4_fl8_dw3_qat10 =====
+accuracy  : FP32 95.48% -> packed 94.21% (PTQ 79.00%, QAT 94.24%)
+model     : 8.663 MB -> 0.926 MB | compression ratio 9.35x
+weights   : 8.402 MB -> payload 0.796 MB + scales 66.7 KB | ratio 9.76x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (14.1% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.013 MB | ratio 8.63x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run g8liczyl
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_105102-g8liczyl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W3A4_fl8_dw8_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/g8liczyl
+[W3A4_fl8_dw8_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 89.77%
+  QAT epoch 1/10 | train loss 0.7012 | fake-quant test acc 92.77%
+  QAT epoch 2/10 | train loss 0.6899 | fake-quant test acc 93.32%
+  QAT epoch 3/10 | train loss 0.6795 | fake-quant test acc 93.77%
+  QAT epoch 4/10 | train loss 0.6690 | fake-quant test acc 93.85%
+  QAT epoch 5/10 | train loss 0.6668 | fake-quant test acc 93.58%
+  QAT epoch 6/10 | train loss 0.6574 | fake-quant test acc 94.19%
+  QAT epoch 7/10 | train loss 0.6485 | fake-quant test acc 94.21%
+  QAT epoch 8/10 | train loss 0.6420 | fake-quant test acc 94.46%
+  QAT epoch 9/10 | train loss 0.6393 | fake-quant test acc 94.68%
+  QAT epoch 10/10 | train loss 0.6336 | fake-quant test acc 94.51%
+wandb: updating run metadata
+wandb: uploading history steps 9-10, summary, console lines 10-18; uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 0.96
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 8.97997
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W3A4_fl8_dw8_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/g8liczyl
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_105102-g8liczyl/logs
+
+===== W3A4_fl8_dw8_qat10 =====
+accuracy  : FP32 95.48% -> packed 94.52% (PTQ 89.77%, QAT 94.51%)
+model     : 8.663 MB -> 0.965 MB | compression ratio 8.98x
+weights   : 8.402 MB -> payload 0.834 MB + scales 66.7 KB | ratio 9.34x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (13.5% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 1.051 MB | ratio 8.32x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run zdaknalp
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_105709-zdaknalp
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A8_fl8_dw2_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zdaknalp
+[W2A8_fl8_dw2_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 10.00%
+  QAT epoch 1/10 | train loss 1.7294 | fake-quant test acc 83.39%
+  QAT epoch 2/10 | train loss 0.9444 | fake-quant test acc 88.36%
+  QAT epoch 3/10 | train loss 0.8416 | fake-quant test acc 90.42%
+  QAT epoch 4/10 | train loss 0.8020 | fake-quant test acc 90.68%
+  QAT epoch 5/10 | train loss 0.7883 | fake-quant test acc 91.23%
+  QAT epoch 6/10 | train loss 0.7852 | fake-quant test acc 90.74%
+  QAT epoch 7/10 | train loss 0.7626 | fake-quant test acc 91.80%
+  QAT epoch 8/10 | train loss 0.7457 | fake-quant test acc 91.87%
+  QAT epoch 9/10 | train loss 0.7348 | fake-quant test acc 92.43%
+  QAT epoch 10/10 | train loss 0.7211 | fake-quant test acc 92.92%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 2.57
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 13.01771
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W2A8_fl8_dw2_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/zdaknalp
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_105709-zdaknalp/logs
+
+===== W2A8_fl8_dw2_qat10 =====
+accuracy  : FP32 95.48% -> packed 92.91% (PTQ 10.00%, QAT 92.92%)
+model     : 8.663 MB -> 0.665 MB | compression ratio 13.02x
+weights   : 8.402 MB -> payload 0.535 MB + scales 66.7 KB | ratio 14.00x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (19.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 0.748 MB | ratio 11.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run ryxat7l3
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_110315-ryxat7l3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A8_fl8_dw8_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ryxat7l3
+[W2A8_fl8_dw8_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 11.63%
+  QAT epoch 1/10 | train loss 1.0308 | fake-quant test acc 90.88%
+  QAT epoch 2/10 | train loss 0.7742 | fake-quant test acc 91.88%
+  QAT epoch 3/10 | train loss 0.7462 | fake-quant test acc 92.05%
+  QAT epoch 4/10 | train loss 0.7281 | fake-quant test acc 92.28%
+  QAT epoch 5/10 | train loss 0.7203 | fake-quant test acc 92.51%
+  QAT epoch 6/10 | train loss 0.7051 | fake-quant test acc 93.19%
+  QAT epoch 7/10 | train loss 0.6920 | fake-quant test acc 93.14%
+  QAT epoch 8/10 | train loss 0.6790 | fake-quant test acc 93.43%
+  QAT epoch 9/10 | train loss 0.6720 | fake-quant test acc 93.98%
+  QAT epoch 10/10 | train loss 0.6616 | fake-quant test acc 94.03%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 1.46
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 3.99935
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 3.99986
+wandb:        activation_quant_bits 8
+wandb:          activation_quant_kb 1586.00879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 12.17713
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W2A8_fl8_dw8_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/ryxat7l3
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_110315-ryxat7l3/logs
+
+===== W2A8_fl8_dw8_qat10 =====
+accuracy  : FP32 95.48% -> packed 94.02% (PTQ 11.63%, QAT 94.03%)
+model     : 8.663 MB -> 0.711 MB | compression ratio 12.18x
+weights   : 8.402 MB -> payload 0.581 MB + scales 66.7 KB | ratio 13.01x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (18.4% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 1586.0 KB | ratio 4.00x
+VRAM (measured): 8.740 MB -> 0.793 MB | ratio 11.02x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run u11iln8k
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_110921-u11iln8k
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A4_fl8_dw2_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u11iln8k
+[W2A4_fl8_dw2_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 10.00%
+  QAT epoch 1/10 | train loss 1.8423 | fake-quant test acc 77.03%
+  QAT epoch 2/10 | train loss 1.0981 | fake-quant test acc 84.22%
+  QAT epoch 3/10 | train loss 0.9772 | fake-quant test acc 86.85%
+  QAT epoch 4/10 | train loss 0.9153 | fake-quant test acc 88.60%
+  QAT epoch 5/10 | train loss 0.8911 | fake-quant test acc 88.26%
+  QAT epoch 6/10 | train loss 0.8689 | fake-quant test acc 89.67%
+  QAT epoch 7/10 | train loss 0.8465 | fake-quant test acc 90.19%
+  QAT epoch 8/10 | train loss 0.8225 | fake-quant test acc 90.26%
+  QAT epoch 9/10 | train loss 0.8075 | fake-quant test acc 90.73%
+  QAT epoch 10/10 | train loss 0.7914 | fake-quant test acc 91.64%
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 3.83
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 13.01771
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W2A4_fl8_dw2_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u11iln8k
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_110921-u11iln8k/logs
+
+===== W2A4_fl8_dw2_qat10 =====
+accuracy  : FP32 95.48% -> packed 91.65% (PTQ 10.00%, QAT 91.64%)
+model     : 8.663 MB -> 0.665 MB | compression ratio 13.02x
+weights   : 8.402 MB -> payload 0.535 MB + scales 66.7 KB | ratio 14.00x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (19.6% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 0.748 MB | ratio 11.69x
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/anmol-t/.netrc.
+wandb: Currently logged in as: cs25m503 (cs25m503-iit-madras) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run u9jfrrhl
+wandb: Tracking run with wandb version 0.31.2
+wandb: Run data is saved locally in /home/anmol-t/myspace/college/Sem3/system_design_for_deep_learning/Assignment2/wandb/run-20261129_111528-u9jfrrhl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run W2A4_fl8_dw8_qat10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u9jfrrhl
+[W2A4_fl8_dw8_qat10] FP32 95.48% | BN-folded 95.48% | PTQ 10.28%
+  QAT epoch 1/10 | train loss 1.1954 | fake-quant test acc 89.17%
+  QAT epoch 2/10 | train loss 0.8611 | fake-quant test acc 90.41%
+  QAT epoch 3/10 | train loss 0.8190 | fake-quant test acc 91.10%
+  QAT epoch 4/10 | train loss 0.7950 | fake-quant test acc 91.56%
+  QAT epoch 5/10 | train loss 0.7805 | fake-quant test acc 91.17%
+  QAT epoch 6/10 | train loss 0.7630 | fake-quant test acc 91.56%
+  QAT epoch 7/10 | train loss 0.7440 | fake-quant test acc 92.09%
+  QAT epoch 8/10 | train loss 0.7331 | fake-quant test acc 92.41%
+  QAT epoch 9/10 | train loss 0.7223 | fake-quant test acc 92.50%
+  QAT epoch 10/10 | train loss 0.7107 | fake-quant test acc 92.85%
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading config.yaml; uploading output.log
+wandb: uploading history steps 9-10, summary, console lines 10-18
+wandb: 
+wandb: Run history:
+wandb:                     acc_drop ▁
+wandb:             act_scales_bytes ▁
+wandb: activation_compression_ratio ▁
+wandb:           activation_fp32_kb ▁
+wandb:        activation_peak_ratio ▁
+wandb:        activation_quant_bits ▁
+wandb:          activation_quant_kb ▁
+wandb:                      bias_kb ▁
+wandb:                bn_folded_acc ▁
+wandb:            compression_ratio ▁
+wandb:                          +25 ...
+wandb: 
+wandb: Run summary:
+wandb:                     acc_drop 2.63
+wandb:             act_scales_bytes 212
+wandb: activation_compression_ratio 7.97602
+wandb:           activation_fp32_kb 6343
+wandb:        activation_peak_ratio 7.99946
+wandb:        activation_quant_bits 4
+wandb:          activation_quant_kb 795.25879
+wandb:                      bias_kb 66.66406
+wandb:                bn_folded_acc 95.48
+wandb:            compression_ratio 12.17713
+wandb:                          +26 ...
+wandb: 
+wandb: 🚀 View run W2A4_fl8_dw8_qat10 at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2/runs/u9jfrrhl
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cs25m503-iit-madras/cs6886w-a2-mobilenetv2
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261129_111528-u9jfrrhl/logs
+
+===== W2A4_fl8_dw8_qat10 =====
+accuracy  : FP32 95.48% -> packed 92.85% (PTQ 10.28%, QAT 92.85%)
+model     : 8.663 MB -> 0.711 MB | compression ratio 12.18x
+weights   : 8.402 MB -> payload 0.581 MB + scales 66.7 KB | ratio 13.01x
+overheads : scales 66.7 KB, bias 66.7 KB, act scales 212 B, qmeta 159 B = 133.7 KB (18.4% of model)
+activations (1 image, 53 tensors): 6343.0 KB -> 795.3 KB | ratio 7.98x
+VRAM (measured): 8.740 MB -> 0.793 MB | ratio 11.02x
