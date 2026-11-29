@@ -183,7 +183,8 @@ Writes `results/summary_table.{md,csv}`, `results/best_results.json` and
 5. **Bit-packing** — deployment layers store only b-bit codes packed into `uint8`
    (⌈N·b/8⌉ bytes), FP32 per-channel scales, FP32 bias, FP32 activation scale and a
    3-byte metadata vector; weights are unpacked layer-by-layer at inference. The packed
-   model reproduces the fake-quant accuracy.
+   model matches the fake-quant model within ±0.03 % (identical for W8A8); all reported
+   accuracies are those of the packed model.
 6. **Exceptions** — stem conv and classifier kept at 8 bits (0.6 % of weights; input
    image is natively 8-bit); optional 8-bit depthwise convs; biases stay FP32; ReLU6,
    residual adds, pooling and dropout have no parameters.
